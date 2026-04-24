@@ -1,0 +1,18 @@
+{
+  "name": "jmark",
+  "version": "1.0.0",
+  "description": "Chrome extension to download JIRA ticket descriptions as Markdown",
+  "private": true,
+  "scripts": {
+    "test": "jest",
+    "create-icons": "node scripts/create-icons.js"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "jsdom",
+    "testMatch": ["**/tests/**/*.test.js"]
+  }
+}
